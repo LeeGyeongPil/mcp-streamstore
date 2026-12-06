@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.5 - 2026-12-07
 
 - Dev dependencies: refresh the lockfile to pick up the cross-spawn security fix. No runtime changes.
 
