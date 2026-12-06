@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Dev dependencies: refresh the lockfile to pick up the cross-spawn security fix. No runtime changes.
+
 ## 0.1.4
 
 - CI: the required job is offline only (ubuntu-24.04, Node 22.23.5, actions pinned by commit SHA, no service containers) and runs `npm run ci` (tests + demo), the same command you can run locally.
